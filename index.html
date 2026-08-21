@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>VOLTZ3D | Impressão 3D</title>
+
+    <meta
+        name="description"
+        content="Impressão 3D, personalizados, brindes e produtos exclusivos."
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- FUNDO -->
+    <div class="background">
+
+        <div class="blue-glow glow-left"></div>
+
+        <div class="blue-glow glow-right"></div>
+
+        <div class="hex-pattern hex-left"></div>
+
+        <div class="hex-pattern hex-right"></div>
+
+    </div>
+
+
+    <main class="page">
+
+        <!-- ========================================
+             HERO
+        ========================================= -->
+        <section class="hero">
+
+          <div class="logo-area">
+
+            <span class="lightning lightning-1"></span>
+            <span class="lightning lightning-2"></span>
+            <span class="lightning lightning-3"></span>
+
+            <img
+              src="assets/voltz3d.png"
+              alt="VOLTZ3D"
+              class="main-logo"
+            >
+
+          </div>
+
+            
+
+            <p class="intro">
+                Transformamos ideias em realidade com
+                impressão 3D de alta qualidade e produtos
+                personalizados para você ou sua marca.
+            </p>
+
+        </section>
+
+
+        <!-- ========================================
+             LINKS
+        ========================================= -->
+        <section class="main-links reveal">
+
+
+            <a
+              href="https://instagram.com/voltz3d.br"
+              target="_blank"
+              class="main-link instagram"
+            >
+             <div class="link-icon">
+               <i class="fa-brands fa-instagram"></i>
+             </div>
+
+             <div class="link-content">
+                <strong>INSTAGRAM</strong>
+               <span>Acompanhe nossos trabalhos</span>
+             </div>
+
+              <i class="fa-solid fa-chevron-right link-arrow"></i>
+            </a>
+
+
+
+            <!-- SHOPEE -->
+            <a
+                href="https://br.shp.ee/x4mxB2HB"
+                target="_blank"
+                class="main-link shopee"
+            >
+
+                <div class="link-icon">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </div>
+
+
+                <div class="link-content">
+
+                    <strong>SHOPEE</strong>
+
+                    <span>Veja nossos produtos</span>
+
+                </div>
+
+
+                <i class="fa-solid fa-chevron-right link-arrow"></i>
+
+            </a>
+
+
+
+            <!-- MERCADO LIVRE -->
+            <a
+                href="#"
+                target="_blank"
+                class="main-link mercado"
+            >
+
+                <div class="link-icon">
+
+                    <i class="fa-solid fa-handshake"></i>
+
+                </div>
+
+
+                <div class="link-content">
+
+                    <strong>MERCADO LIVRE</strong>
+
+                    <span>Confira nossas ofertas</span>
+
+                </div>
+
+
+                <i class="fa-solid fa-chevron-right link-arrow"></i>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- ========================================
+             TRABALHOS
+        ========================================= -->
+        <section class="portfolio reveal">
+
+            <div class="section-heading">
+
+                <i class="fa-solid fa-cube"></i>
+
+                <h2>
+                    ALGUNS DOS
+                    <span>NOSSOS TRABALHOS</span>
+                </h2>
+
+            </div>
+
+
+            <div class="portfolio-grid">
+
+                <article class="portfolio-card">
+
+                    <img
+                        src="assets/trabalho-1.png"
+                        alt="Produto VOLTZ3D"
+                    >
+
+                </article>
+
+
+                <article class="portfolio-card">
+
+                    <img
+                        src="assets/trabalho-2.png"
+                        alt="Produto personalizado VOLTZ3D"
+                    >
+
+                </article>
+
+
+                <article class="portfolio-card">
+
+                    <img
+                        src="assets/trabalho-3.png"
+                        alt="Impressão 3D VOLTZ3D"
+                    >
+
+                </article>
+
+            </div>
+
+        </section>
+
+<!-- =========================================
+     ORÇAMENTO
+========================================= -->
+<section class="quote-section reveal">
+
+    <!-- IMPRESSORA -->
+    <div class="quote-image">
+        <img
+            src="assets/impressora-3d.png"
+            alt="Impressora 3D VOLTZ3D"
+        >
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div class="quote-content">
+
+        <span class="quote-label">PROJETO PERSONALIZADO</span>
+
+        <h2>
+            SOLICITE SEU
+            <span>ORÇAMENTO</span>
+        </h2>
+
+        <p class="quote-description">
+            Conte sua ideia pra gente e envie os principais
+            detalhes do seu projeto.
+        </p>
+
+        <form class="quote-form" id="quoteForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Seu nome"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seu@email.com"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="project">O que você deseja?</label>
+
+                    <select id="project" name="project" required>
+                        <option value="">Selecione</option>
+                        <option value="Peça personalizada">
+                            Peça personalizada
+                        </option>
+                        <option value="Brinde personalizado">
+                            Brinde personalizado
+                        </option>
+                        <option value="Impressão 3D">
+                            Impressão 3D
+                        </option>
+                        <option value="Outro">
+                            Outro
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group form-quantity">
+                    <label for="quantity">Quantidade</label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        name="quantity"
+                        min="1"
+                        placeholder="Ex: 10"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="message">Conte sua ideia</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="3"
+                    placeholder="Descreva o que você gostaria de produzir..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="quote-submit">
+
+                <i class="fa-regular fa-envelope"></i>
+
+                ENVIAR ORÇAMENTO
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+        <!-- ========================================
+             CONTATO
+        ========================================= -->
+        <section class="contact reveal">
+
+            <div class="contact-title">
+
+                <span></span>
+
+                <h2>
+                    ENTRE EM CONTATO
+                </h2>
+
+                <span></span>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <!-- EMAIL -->
+                <a
+                    href="mailto:contato@voltz3d.com.br"
+                    class="contact-item"
+                >
+
+                    <i class="fa-regular fa-envelope blue-icon"></i>
+
+                    <div>
+
+                        <strong>
+                            Contato.voltz3d@gmail.com
+                        </strong>
+
+                        <span>
+                            E-mail
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================================
+             RODAPÉ
+        ========================================= -->
+        <footer>
+
+            <p>
+                © <span id="current-year"></span>
+                VOLTZ3D. Todos os direitos reservados.
+            </p>
+
+            <p>
+                Feito com
+                <strong class="bolt-footer">ϟ</strong>
+                tecnologia e criatividade
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
