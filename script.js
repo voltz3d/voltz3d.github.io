@@ -9,6 +9,7 @@ if (year) {
 }
 
 
+
 // ============================================
 // ANIMAÇÃO DE ENTRADA
 // ============================================
@@ -17,45 +18,56 @@ const revealElements =
     document.querySelectorAll(".reveal");
 
 
-const revealObserver =
-    new IntersectionObserver(
+if ("IntersectionObserver" in window) {
 
-        (entries, observer) => {
+    const revealObserver =
+        new IntersectionObserver(
 
-            entries.forEach((entry) => {
+            (entries, observer) => {
 
-                if (entry.isIntersecting) {
+                entries.forEach((entry) => {
 
-                    entry.target.classList.add(
-                        "visible"
-                    );
+                    if (entry.isIntersecting) {
 
-                    observer.unobserve(
-                        entry.target
-                    );
+                        entry.target.classList.add("visible");
 
-                }
+                        observer.unobserve(
+                            entry.target
+                        );
 
-            });
+                    }
 
-        },
+                });
 
-        {
-            threshold: 0.10
-        }
+            },
 
-    );
+            {
+                threshold: 0.10
+            }
+
+        );
 
 
-revealElements.forEach((element) => {
+    revealElements.forEach((element) => {
 
-    revealObserver.observe(element);
+        revealObserver.observe(element);
 
-});
+    });
+
+} else {
+
+    revealElements.forEach((element) => {
+
+        element.classList.add("visible");
+
+    });
+
+}
+
 
 
 // ============================================
-// HERO APARECE IMEDIATAMENTE
+// HERO
 // ============================================
 
 window.addEventListener("load", () => {
@@ -63,34 +75,58 @@ window.addEventListener("load", () => {
     const hero =
         document.querySelector(".hero");
 
-    if (hero) {
-
-        setTimeout(() => {
-
-            hero.classList.add("visible");
-
-        }, 120);
-
+    if (!hero) {
+        return;
     }
+
+    setTimeout(() => {
+
+        hero.classList.add("visible");
+
+    }, 120);
 
 });
 
-const quoteForm = document.getElementById("quoteForm");
 
-quoteForm.addEventListener("submit", function (event) {
 
-    event.preventDefault();
+// ============================================
+// FORMULÁRIO
+// ============================================
 
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const project = document.getElementById("project").value;
-    const quantity = document.getElementById("quantity").value;
-    const message = document.getElementById("message").value;
+const quoteForm =
+    document.getElementById("quoteForm");
 
-    const subject = `Solicitação de orçamento - ${name}`;
 
-    const body = `
-Olá, VOLTZ3D!
+if (quoteForm) {
+
+    quoteForm.addEventListener(
+        "submit",
+        function (event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document.getElementById("name").value.trim();
+
+            const email =
+                document.getElementById("email").value.trim();
+
+            const project =
+                document.getElementById("project").value;
+
+            const quantity =
+                document.getElementById("quantity").value;
+
+            const message =
+                document.getElementById("message").value.trim();
+
+
+            const subject =
+                `Solicitação de orçamento - ${name}`;
+
+
+            const body = `Olá, VOLTZ3D!
 
 Gostaria de solicitar um orçamento.
 
@@ -100,12 +136,19 @@ Tipo de projeto: ${project}
 Quantidade: ${quantity}
 
 Descrição do projeto:
-${message}
-    `;
+${message}`;
 
-    const destination = "contato.voltz3d@gmail.com";
 
-    window.location.href =
-        `mailto:${destination}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            const destination =
+                "contato.voltz3d@gmail.com";
 
-});
+
+            window.location.href =
+                `mailto:${destination}` +
+                `?subject=${encodeURIComponent(subject)}` +
+                `&body=${encodeURIComponent(body)}`;
+
+        }
+    );
+
+}
